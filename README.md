@@ -58,10 +58,11 @@ Pads are numbered top to bottom. `SA1` means side A, pad 1.
 | USB PD charging | works |
 | USB 2.0 | works |
 | USB 3 | works at 5 Gb/s with a USB 3.2 Gen 1 flash drive |
+| USB 3.2 Gen 2 | works |
 | Ethernet | linked at 5 Gb/s |
-| HDMI | works at 1080p60 on a Samsung TV |
-| 10 Gb/s device | not tested |
-| Charging at 100W | not verified |
+| HDMI | works |
+| 10 Gb/s device | Works |
+| Charging at 100W | Works |
 
 The donor cable may not be rated for 100W. Check for heat before using a high-wattage charger.
 
@@ -70,3 +71,6 @@ Note: macOS lists **Anker USB-C Hub Device** at 480 Mb/s. That is normal. Check 
 ## Disclaimer
 
 This is a personal repair log, not affiliated with Anker. Use it at your own risk.
+when i ask anker support for the pinout, they refused it. Fuck you !!!
+
+and never mind, i reverse engineer my self.
